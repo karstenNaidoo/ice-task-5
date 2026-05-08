@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">iceTask5</string>
+    <string name="hint_student_name">Student Name</string>
+    <string name="hint_student_number">Student Number</string>
+    <string name="hint_course">Course</string>
+    <string name="button_add_student">Add Student</string>
+    <string name="label_name">Name: %1$s</string>
+    <string name="label_student_no">Student No: %1$s</string>
+    <string name="label_course">Course: %1$s</string>
+    <string name="button_delete">Delete</string>
+</resources>
